@@ -1,6 +1,9 @@
-﻿# 🏡 Bangalore Home Price Prediction
+<img width="1897" height="866" alt="Screenshot 2026-12-11 121843" src="https://github.com/user-attachments/assets/d77faef0-610a-403d-8048-92b1053944d4" /># 🏡 Bangalore Home Price Prediction
 
 A machine-learning web app that estimates the price of a home in Bangalore based on area, BHK, bathrooms and location.
+
+## Screenshot
+![Bangalore Home Price Prediction App](![Uploading Screenshot 2026-12-11 121843.png…])
 
 ## Features
 - Instant price estimate (in Lakhs INR)
@@ -16,6 +19,7 @@ HTML, CSS, JavaScript, jQuery · Python, Flask · pandas, NumPy, scikit-learn
 ├── server.py                     # Flask API
 ├── util.py                       # Model loading and prediction
 ├── artifacts/                    # Trained model + columns.json
+├── screenshots/                  # App screenshot
 ├── prediction.ipynb              # Data cleaning and model training
 └── Bengaluru_House_Data.csv      # Dataset
 ```
